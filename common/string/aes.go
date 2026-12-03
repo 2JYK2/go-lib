@@ -9,7 +9,7 @@ import (
 
 const (
 	key = "vgdgc8IcFbhfOxsLT69_mty0PQdSmfwNZfwxeBQVMPDz53EDcJFQE7KUVzGxeesP"
-	iv  = "Xzo_aYJWZUfF-9AYB_cmNR5JhdBSGpSiNFGb3-e5NXHDhBFsXXzbKK1lqoirENEl"
+	iv  = "Xzo_aYJWZUfF-9AYB_cmNR5JhdBSGpSiNFGb3-e5NXHDhBFsXXzbKK1lqoirENE2"
 )
 
 // pkcs7Padding 填充
