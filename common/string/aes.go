@@ -8,8 +8,8 @@ import (
 )
 
 const (
-	key = "Qm8rT9vXcL2nP5sD7fH1jK0wZyA6bN3m"
-	iv  = "pL9xV2cD8sH1mQ7a"
+	key = "vgdgc8IcFbhfOxsLT69_mty0PQdSmfwNZfwxeBQVMPDz53EDcJFQE7KUVzGxeesP"
+	iv  = "Xzo_aYJWZUfF-9AYB_cmNR5JhdBSGpSiNFGb3-e5NXHDhBFsXXzbKK1lqoirENEl"
 )
 
 // pkcs7Padding 填充
